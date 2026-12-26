@@ -1,0 +1,13 @@
+{
+  "folders": [
+    {
+      "name": "Task MCP Server",
+      "path": "task-mcp-server"
+    },
+    {
+      "name": "Task MCP Client",
+      "path": "task-mcp-client"
+    }
+  ],
+  "settings": {}
+}
